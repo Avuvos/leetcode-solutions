@@ -1,11 +1,11 @@
 # LeetCode Solutions
 
-![Total](https://img.shields.io/badge/Total-1783-blue) ![Easy](https://img.shields.io/badge/Easy-548-success) ![Medium](https://img.shields.io/badge/Medium-962-orange) ![Hard](https://img.shields.io/badge/Hard-273-red)
+![Total](https://img.shields.io/badge/Total-1787-blue) ![Easy](https://img.shields.io/badge/Easy-550-success) ![Medium](https://img.shields.io/badge/Medium-964-orange) ![Hard](https://img.shields.io/badge/Hard-273-red)
 
 My solutions for LeetCode problems.
 
 - **LeetCode Profile:** [Avuvos](https://leetcode.com/Avuvos/)
-- **Total Solved:** 1783
+- **Total Solved:** 1787
 - **Global Rank:** Top 0.31%
 
 ## Solutions
@@ -1795,3 +1795,7 @@ My solutions for LeetCode problems.
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | Easy | [cpp](./solutions/4001-4500/4111-count-consistent-subarrays-i.cpp) |
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | Medium | [cpp](./solutions/4001-4500/4112-maximize-score-after-zeroing-subtrees.cpp) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | Medium | [cpp](./solutions/4001-4500/4113-game-of-divisible-sums.cpp) |
+| 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | Easy | [cpp](./solutions/4001-4500/4120-count-dominant-elements.cpp) |
+| 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | Easy | [cpp](./solutions/4001-4500/4125-find-the-mirror-exception.cpp) |
+| 4126 | [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | Medium | [cpp](./solutions/4001-4500/4126-count-valid-k-distance-strings.cpp) |
+| 4127 | [Maximum Billboard Revenue](https://leetcode.com/problems/maximum-billboard-revenue/) | Medium | [cpp](./solutions/4001-4500/4127-maximum-billboard-revenue.cpp) |
