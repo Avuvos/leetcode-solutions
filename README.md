@@ -1,11 +1,11 @@
 # LeetCode Solutions
 
-![Total](https://img.shields.io/badge/Total-1787-blue) ![Easy](https://img.shields.io/badge/Easy-550-success) ![Medium](https://img.shields.io/badge/Medium-964-orange) ![Hard](https://img.shields.io/badge/Hard-273-red)
+![Total](https://img.shields.io/badge/Total-1793-blue) ![Easy](https://img.shields.io/badge/Easy-551-success) ![Medium](https://img.shields.io/badge/Medium-969-orange) ![Hard](https://img.shields.io/badge/Hard-273-red)
 
 My solutions for LeetCode problems.
 
 - **LeetCode Profile:** [Avuvos](https://leetcode.com/Avuvos/)
-- **Total Solved:** 1787
+- **Total Solved:** 1793
 - **Global Rank:** Top 0.31%
 
 ## Solutions
@@ -1788,6 +1788,9 @@ My solutions for LeetCode problems.
 | 4090 | [Count Magical Substring Pairs I](https://leetcode.com/problems/count-magical-substring-pairs-i/) | Medium | [cpp](./solutions/4001-4500/4090-count-magical-substring-pairs-i.cpp) |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | Easy | [cpp](./solutions/4001-4500/4092-binary-digit-score.cpp) |
 | 4093 | [Maximize Sum After At Most K Digit Rearrangements](https://leetcode.com/problems/maximize-sum-after-at-most-k-digit-rearrangements/) | Medium | [cpp](./solutions/4001-4500/4093-maximize-sum-after-at-most-k-digit-rearrangements.cpp) |
+| 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | Easy | [cpp](./solutions/4001-4500/4097-minimum-value-of-merged-integers.cpp) |
+| 4098 | [Minimize the Maximum Value of GCD-Connected Array](https://leetcode.com/problems/minimize-the-maximum-value-of-gcd-connected-array/) | Medium | [cpp](./solutions/4001-4500/4098-minimize-the-maximum-value-of-gcd-connected-array.cpp) |
+| 4099 | [Minimum Operations to Sort With Locked Indices](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) | Medium | [cpp](./solutions/4001-4500/4099-minimum-operations-to-sort-with-locked-indices.cpp) |
 | 4102 | [Count Valid Substrings I](https://leetcode.com/problems/count-valid-substrings-i/) | Medium | [cpp](./solutions/4001-4500/4102-count-valid-substrings-i.cpp) |
 | 4103 | [Remove Elements by Type and Color](https://leetcode.com/problems/remove-elements-by-type-and-color/) | Medium | [cpp](./solutions/4001-4500/4103-remove-elements-by-type-and-color.cpp) |
 | 4104 | [Count Valid Substrings II](https://leetcode.com/problems/count-valid-substrings-ii/) | Medium | [cpp](./solutions/4001-4500/4104-count-valid-substrings-ii.cpp) |
@@ -1795,7 +1798,10 @@ My solutions for LeetCode problems.
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | Easy | [cpp](./solutions/4001-4500/4111-count-consistent-subarrays-i.cpp) |
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | Medium | [cpp](./solutions/4001-4500/4112-maximize-score-after-zeroing-subtrees.cpp) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | Medium | [cpp](./solutions/4001-4500/4113-game-of-divisible-sums.cpp) |
+| 4117 | [Minimum Range After Sum Operations](https://leetcode.com/problems/minimum-range-after-sum-operations/) | Medium | [cpp](./solutions/4001-4500/4117-minimum-range-after-sum-operations.cpp) |
 | 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | Easy | [cpp](./solutions/4001-4500/4120-count-dominant-elements.cpp) |
 | 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | Easy | [cpp](./solutions/4001-4500/4125-find-the-mirror-exception.cpp) |
 | 4126 | [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | Medium | [cpp](./solutions/4001-4500/4126-count-valid-k-distance-strings.cpp) |
 | 4127 | [Maximum Billboard Revenue](https://leetcode.com/problems/maximum-billboard-revenue/) | Medium | [cpp](./solutions/4001-4500/4127-maximum-billboard-revenue.cpp) |
+| 4130 | [Time Needed to Receive Candy](https://leetcode.com/problems/time-needed-to-receive-candy/) | Medium | [cpp](./solutions/4001-4500/4130-time-needed-to-receive-candy.cpp) |
+| 4131 | [Decrypt the Message](https://leetcode.com/problems/decrypt-the-message/) | Medium | [cpp](./solutions/4001-4500/4131-decrypt-the-message.cpp) |
